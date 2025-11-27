@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>حاسبة العمر الديناميكية</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- نافذة الترحيب -->
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+            <h2>أهلاً وسهلاً بك!</h2>
+            <p>نرحب بك في حاسبة العمر الديناميكية. استمتع بالتجربة.</p>
+            <button id="startBtn">ابدأ</button>
+        </div>
+    </div>
+
+    <div class="container" id="container">
+        <h1>حاسبة العمر الديناميكية</h1>
+
+        <button id="toggleDarkMode" class="dark-mode-toggle">تبديل الوضع الليلي</button>
+
+        <div class="selectors">
+            <select id="year" aria-label="اختر السنة"></select>
+            <select id="month" aria-label="اختر الشهر"></select>
+            <select id="day" aria-label="اختر اليوم"></select>
+        </div>
+
+        <button id="calculateBtn">حساب العمر</button>
+
+        <div id="result" class="result"></div>
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
